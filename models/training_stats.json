@@ -1,0 +1,9 @@
+{
+  "iteration": 10,
+  "step": 500,
+  "games_played": 50,
+  "samples_generated": 47520,
+  "total_loss": 3.9849441051483154,
+  "policy_loss": 3.8933921098709106,
+  "value_loss": 0.09155198223874322
+}

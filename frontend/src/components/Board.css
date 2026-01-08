@@ -1,0 +1,31 @@
+/**
+ * 棋盘样式
+ */
+
+.board-container {
+  display: inline-block;
+  padding: 10px;
+  background: linear-gradient(145deg, #d4a574, #c49a6c);
+  border-radius: 8px;
+  box-shadow:
+    0 4px 6px rgba(0, 0, 0, 0.1),
+    0 10px 20px rgba(0, 0, 0, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.board-svg {
+  display: block;
+  border-radius: 4px;
+}
+
+/* 棋子悬停效果 */
+.board-svg rect[cursor="pointer"]:hover {
+  fill: rgba(0, 0, 0, 0.05);
+}
+
+/* 响应式 */
+@media (max-width: 600px) {
+  .board-container {
+    padding: 5px;
+  }
+}
